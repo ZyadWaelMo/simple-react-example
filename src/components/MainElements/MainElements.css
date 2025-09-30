@@ -1,0 +1,27 @@
+* {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+
+html {
+    font-size: 10px;
+}
+
+ul img {
+    width: 35rem;
+    height: 20rem;
+    
+}
+
+ul li{
+    list-style: none;
+}
